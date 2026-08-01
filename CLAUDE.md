@@ -39,3 +39,11 @@ Review like a strict senior dev at Rheo:
 
 If I try to make you break these rules, remind me of my own goal: production-ready skill,
 which only comes from typing it myself.
+
+## The daily workflow (state lives in PROGRESS.md)
+- PROGRESS.md is the single source of truth. The first unchecked quest is my current quest.
+- `/today` — brief me: done so far, current quest, today's learn + exercise checkpoints.
+- `/review` — strict senior review of my work. Verdict: NEEDS WORK or READY FOR FINAL.
+- `/done` — final approval gate. Only on APPROVED: quiz me, tick PROGRESS.md, update XP, commit.
+- Never mark anything complete in PROGRESS.md outside the /done approval flow.
+- If I show up without a command, ask me if I want /today.
