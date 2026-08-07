@@ -4,7 +4,7 @@
 > The first unchecked quest is ALWAYS my current quest. Update this file only when a
 > quest passes final review (via /done). Never check off anything yourself without approval flow.
 
-**Total XP earned: 0 / 1600**
+**Total XP earned: 0 / 1660**
 
 ## World 0 · HTML & CSS Foundry (Weeks 1–2)
 - [ ] Semantic Skeleton (20 XP) — profile page, pure semantic HTML, zero CSS
@@ -40,9 +40,21 @@
 - [ ] Test Trials (30 XP) — Jest + RTL for hook and form
 - [ ] Performance Peak (25 XP) — profile, memo, react-window virtualization
 - [ ] Codebase Raid (30 XP) — trace one Rheo feature end-to-end
-- [ ] BOSS · Job Hunt Dashboard (90 XP) — kanban tracker, full Rheo stack
 
-## World 4 · Next.js Ascension (Weeks 13–15)
+## BOSS · codingdude.com — Ship It For Real (150 XP) (Weeks 13–14)
+
+> Full spec: [world-3/codingdude/SPEC.md](world-3/codingdude/SPEC.md)
+> Real domain, real users, presented to my manager. Rheo stack, no shortcuts.
+> Replaces the old Job Hunt Dashboard boss — same skills, real stakes.
+
+- [ ] S1 · Decisions & Data Model (15 XP) — open decisions settled, domain, wireframes, tables + seed, RLS on
+- [ ] S2 · Shell & Routing (25 XP) — Vite/TS/SCSS modules, Router v5, responsive two-density grid
+- [ ] S3 · The Picks Engine (30 XP) — RTK + saga + services, ranked cards, filters, all four states
+- [ ] S4 · Blog & Feed (25 XP) — blog list + detail route, scheduled auto-feed into my own DB
+- [ ] S5 · Admin Console (35 XP) — ProtectedRoute + auth, Formik/Yup CRUD for every entity
+- [ ] S6 · Harden & Ship (20 XP) — Jest/RTL, a11y, Lighthouse, meta, domain live, real feedback
+
+## World 4 · Next.js Ascension (Weeks 15–17)
 - [ ] App Router Basics (30 XP) — layouts, nested routes, loading.tsx, Tailwind
 - [ ] Server Components (35 XP) — server-fetch list, client search box
 - [ ] Server Actions (35 XP) — guestbook: action + revalidate + useFormStatus
@@ -50,7 +62,7 @@
 - [ ] Deploy Day (25 XP) — Vercel, env vars, preview deploys
 - [ ] BOSS · Ship a Product (120 XP) — auth + DB + CRUD + tests, deployed
 
-## World 5 · Vinode Vision (Weeks 16–20)
+## World 5 · Vinode Vision (Weeks 18–22)
 - [ ] Video Player Anatomy (30 XP) — custom player from bare <video>
 - [ ] Drag-to-Orbit Engine (40 XP) — drag → currentTime turntable rotation
 - [ ] Video-Node Graph (40 XP) — nodes = camera states, edges = transition clips

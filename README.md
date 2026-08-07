@@ -1,6 +1,6 @@
 # Frontend Quest ⚔️
 
-My 20-week build-first journey to production-ready frontend.
+My 22-week build-first journey to production-ready frontend.
 HTML/CSS → JS → React → production React stack → Next.js → a Vinode-style interactive 3D property viewer.
 
 ## Worlds
@@ -11,8 +11,9 @@ HTML/CSS → JS → React → production React stack → Next.js → a Vinode-st
 | `world-1` | JS Reforged | 3–4 |
 | `world-2` | React Awakens | 5–7 |
 | `world-3` | Production Gauntlet | 8–12 |
-| `world-4` | Next.js Ascension | 13–15 |
-| `world-5` | Vinode Vision (video-node 3D viewer) | 16–20 |
+| **BOSS** | **[codingdude.com](world-3/codingdude/SPEC.md)** — real product, real users, Rheo stack | **13–14** |
+| `world-4` | Next.js Ascension | 15–17 |
+| `world-5` | Vinode Vision (video-node 3D viewer) | 18–22 |
 
 ## Rules
 
